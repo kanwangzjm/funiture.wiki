@@ -1,5 +1,5 @@
 ## 项目请求
-`cat catalina.out | grep ' - Mapped "' | awk '{print }' | awk -F ']' '{print }' | awk -F '[' '{print }' | sort | uniq`
+`cat catalina.out | grep ' - Mapped "' | awk '{print $7}' | awk -F ']' '{print $1}' | awk -F '[' '{print $2}' | sort | uniq`
 * /admin/article/save.json
 * /admin/article/update.json
 * /admin/file/download.do
